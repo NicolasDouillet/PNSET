@@ -62,3 +62,4 @@ List of the PNSET functions ( 08 / 17 / 2025 )
 TODO :
 
 - Reduce 0:n base prime search interval for polynoms
+- Anagram / circular primes
