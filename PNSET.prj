@@ -7,13 +7,13 @@
     <param.summary>Prime Number Set Exploration Toolbox</param.summary>
     <param.description>Toolbox for prime number set exploration.</param.description>
     <param.screenshot>C:\Users\Nicolas\Pictures\Icônes\1724506114.png</param.screenshot>
-    <param.version>1.12.1</param.version>
+    <param.version>1.12.2</param.version>
     <param.output>${PROJECT_ROOT}\PNSET.mltbx</param.output>
     <param.products.name />
     <param.products.id />
     <param.products.version />
     <param.platforms />
-    <param.guid>43ad9b85-d46c-458f-8ae2-565e0fb96aab</param.guid>
+    <param.guid>ec96528c-7785-48cc-bd66-1cefde1daa74</param.guid>
     <param.exclude.filters />
     <param.exclude.pcodedmfiles>true</param.exclude.pcodedmfiles>
     <param.examples />
