@@ -5,15 +5,15 @@
     <param.email>nicolas.douillet9@gmail.com</param.email>
     <param.company />
     <param.summary>Prime Number Set Exploration Toolbox</param.summary>
-    <param.description>Toolbox for prime number set exploration</param.description>
+    <param.description>Toolbox for prime number set exploration .</param.description>
     <param.screenshot>C:\Users\Nicolas\Pictures\Icônes\1724506114.png</param.screenshot>
-    <param.version>1.2.0</param.version>
+    <param.version>1.12.0</param.version>
     <param.output>${PROJECT_ROOT}\PNSET.mltbx</param.output>
     <param.products.name />
     <param.products.id />
     <param.products.version />
     <param.platforms />
-    <param.guid>f12a7e74-ef5b-41b0-8d6a-dbae2bfa962c</param.guid>
+    <param.guid>2d914a98-8db2-430e-b57d-d0c3d28e45c7</param.guid>
     <param.exclude.filters />
     <param.exclude.pcodedmfiles>true</param.exclude.pcodedmfiles>
     <param.examples />
